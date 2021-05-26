@@ -1,0 +1,1 @@
+Me decidí por esta aplicación, por qué busque cachimbas en Google Play y apenas había aplicaciones de este tipo. Quiero hacer esta aplicación primero para mi como consumidor y si es posible al resto de consumidores.
